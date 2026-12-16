@@ -1,0 +1,1 @@
+package com.chennai.ride;public class Driver {private final String name;private final String vehicleNumber;public Driver(String name,String vehicleNumber){this.name=name;this.vehicleNumber=vehicleNumber;}public String getName(){return name;}public String getVehicleNumber(){return vehicleNumber;}}
